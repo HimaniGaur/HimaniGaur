@@ -19,7 +19,28 @@ A provider-agnostic TypeScript SDK that evaluates supplied route alternatives ag
 
 [Quickstart](https://github.com/HimaniGaur/waylit#quickstart) · [SDK contract](https://github.com/HimaniGaur/waylit/blob/main/docs/sdk-contract.md) · [Architecture](https://github.com/HimaniGaur/waylit#architecture)
 
-### Earlier engineering projects
+### [Cross-Team Dependency Radar — product intelligence & workflow automation](https://github.com/HimaniGaur/cross-team-dependency-radar)
+
+A functional, browser-local MVP that turns JSON/CSV task snapshots into an explainable delivery action queue.
+
+- Models task and team relationships; detects circular dependencies, ownership gaps, overdue work, and cascading downstream impact.
+- Uses deterministic graph analysis and transparent priority scores; each finding includes evidence and concrete next actions.
+- Includes an interactive dependency map, filters, and Markdown/JSON report exports. No API key required.
+- Product brief, PRD, decision log, architecture, roadmap, and evaluation document the choices behind the implementation.
+
+[Live demo](https://himanigaur.github.io/cross-team-dependency-radar/) · [Product decisions](https://github.com/HimaniGaur/cross-team-dependency-radar/blob/main/docs/DECISION_LOG.md) · [Source](https://github.com/HimaniGaur/cross-team-dependency-radar)
+
+### Personal Gym App — consumer fitness product · In development
+
+**Project February** is a private personal fitness app built with React, TypeScript, and TanStack Start. It combines configurable schedules, full or shortened session logging, recovery-aware tracking, session timers, and an adaptive planning preview that preserves logged history.
+
+Workout records stay in local browser storage. Versioned JSON backup imports are validated; JSON/CSV exports support portability. The implementation separates planning, fitness rules, dose calculations, storage validation, and timers into testable modules.
+
+[Implementation summary](projects/project-february.md) · Source and preview remain private; no public demo is currently available.
+
+## Pre-AI Engineering Projects
+
+These earlier projects demonstrate my foundational software engineering work before widespread AI-assisted development: building component-based interfaces, APIs, mobile workflows, and data persistence. They are presented as learning projects and legacy prototypes, with their current limitations documented in each repository.
 
 | Project | Implementation | Scope |
 | --- | --- | --- |
